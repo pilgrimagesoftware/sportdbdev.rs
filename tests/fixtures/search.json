@@ -1,0 +1,581 @@
+{
+ "query": "arsenal",
+ "results": [
+  {
+   "id": "hA1Zm19f",
+   "url": "arsenal",
+   "name": "Arsenal",
+   "link": "/api/flashscore/team/arsenal/hA1Zm19f",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "team",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 198,
+    "name": "England",
+    "images": [
+     "https://static.flashscore.com/res/image/data/2yGc8QR6-fqCjSvcO.png",
+     "https://static.flashscore.com/res/image/data/dbF17psD-fqCjSvcO.png"
+    ],
+    "link": "/api/flashscore/football/england:198"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/fwtiqyQt-vcNAdtF9.png",
+    "https://static.flashscore.com/res/image/data/pfchdCg5-vcNAdtF9.png",
+    "https://static.flashscore.com/res/image/data/0n1ffK6k-vcNAdtF9.png"
+   ]
+  },
+  {
+   "id": "hfGlpT1g",
+   "url": "arsenal",
+   "name": "Arsenal U19",
+   "link": "/api/flashscore/team/arsenal/hfGlpT1g",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "team",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 198,
+    "name": "England",
+    "images": [
+     "https://static.flashscore.com/res/image/data/2yGc8QR6-fqCjSvcO.png",
+     "https://static.flashscore.com/res/image/data/dbF17psD-fqCjSvcO.png"
+    ],
+    "link": "/api/flashscore/football/england:198"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/p2NJK9Sc-0KPo4rhR.png",
+    "https://static.flashscore.com/res/image/data/EevVDbBr-0KPo4rhR.png",
+    "https://static.flashscore.com/res/image/data/nTA3yg96-0KPo4rhR.png"
+   ]
+  },
+  {
+   "id": "8CKOoQdn",
+   "url": "arsenal",
+   "name": "Arsenal W",
+   "link": "/api/flashscore/team/arsenal/8CKOoQdn",
+   "gender": {
+    "id": 2,
+    "name": "Women"
+   },
+   "type": "team",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 198,
+    "name": "England",
+    "images": [
+     "https://static.flashscore.com/res/image/data/2yGc8QR6-fqCjSvcO.png",
+     "https://static.flashscore.com/res/image/data/dbF17psD-fqCjSvcO.png"
+    ],
+    "link": "/api/flashscore/football/england:198"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/EZVK6zoh-QmAvFdvS.png",
+    "https://static.flashscore.com/res/image/data/WbvWGBEG-QmAvFdvS.png",
+    "https://static.flashscore.com/res/image/data/8QWmNJR0-QmAvFdvS.png"
+   ]
+  },
+  {
+   "id": "MDWFGZtm",
+   "url": "arsenal",
+   "name": "Arsenal U23",
+   "link": "/api/flashscore/team/arsenal/MDWFGZtm",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "team",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 198,
+    "name": "England",
+    "images": [
+     "https://static.flashscore.com/res/image/data/2yGc8QR6-fqCjSvcO.png",
+     "https://static.flashscore.com/res/image/data/dbF17psD-fqCjSvcO.png"
+    ],
+    "link": "/api/flashscore/football/england:198"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/O40m0zTc-tQVzpvmc.png",
+    "https://static.flashscore.com/res/image/data/IPp7gPBr-tQVzpvmc.png",
+    "https://static.flashscore.com/res/image/data/QVmXGJ96-tQVzpvmc.png"
+   ]
+  },
+  {
+   "id": "ngXZTiDH",
+   "url": "arsenal",
+   "name": "Arsenal U21",
+   "link": "/api/flashscore/team/arsenal/ngXZTiDH",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "team",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 198,
+    "name": "England",
+    "images": [
+     "https://static.flashscore.com/res/image/data/2yGc8QR6-fqCjSvcO.png",
+     "https://static.flashscore.com/res/image/data/dbF17psD-fqCjSvcO.png"
+    ],
+    "link": "/api/flashscore/football/england:198"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/nFPtx083-AoPf3VKt.png",
+    "https://static.flashscore.com/res/image/data/r1oynyxS-AoPf3VKt.png",
+    "https://static.flashscore.com/res/image/data/ltDQhqkC-AoPf3VKt.png"
+   ]
+  },
+  {
+   "id": "2TVOKuTs",
+   "url": "arsenal-dzerzhinsk",
+   "name": "Arsenal Dzerzhinsk",
+   "link": "/api/flashscore/team/arsenal-dzerzhinsk/2TVOKuTs",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "team",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 31,
+    "name": "Belarus",
+    "images": [
+     "https://static.flashscore.com/res/image/data/x6vfdXoI-0MzMGouq.png",
+     "https://static.flashscore.com/res/image/data/WSwbei1O-0MzMGouq.png"
+    ],
+    "link": "/api/flashscore/football/belarus:31"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/jiwD6KjQ-2gDH1K0U.png",
+    "https://static.flashscore.com/res/image/data/COdTa9ZA-2gDH1K0U.png",
+    "https://static.flashscore.com/res/image/data/2oTJJ3Qq-OrlNM3Wu.png"
+   ]
+  },
+  {
+   "id": "WvfLqYI6",
+   "url": "arsenal-kiev",
+   "name": "Arsenal Kiev",
+   "link": "/api/flashscore/team/arsenal-kiev/WvfLqYI6",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "team",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 195,
+    "name": "Ukraine",
+    "images": [
+     "https://static.flashscore.com/res/image/data/bVmObuQ6-6RNA8w5n.png",
+     "https://static.flashscore.com/res/image/data/hhmScauD-6RNA8w5n.png"
+    ],
+    "link": "/api/flashscore/football/ukraine:195"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/SWncM3jQ-tneUjJf7.png",
+    "https://static.flashscore.com/res/image/data/Y1wWSvDa-tneUjJf7.png",
+    "https://static.flashscore.com/res/image/data/KI71zmQq-tneUjJf7.png"
+   ]
+  },
+  {
+   "id": "SULbStSO",
+   "url": "arsenal-sarandi",
+   "name": "Arsenal Sarandi 2",
+   "link": "/api/flashscore/team/arsenal-sarandi/SULbStSO",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "team",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 22,
+    "name": "Argentina",
+    "images": [
+     "https://static.flashscore.com/res/image/data/Ea1ZZ85C-WzGSpHzt.png",
+     "https://static.flashscore.com/res/image/data/8M0wZSKI-WzGSpHzt.png"
+    ],
+    "link": "/api/flashscore/football/argentina:22"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/M72oJcoh-buTLbsXo.png",
+    "https://static.flashscore.com/res/image/data/IgOuTYEG-buTLbsXo.png",
+    "https://static.flashscore.com/res/image/data/OYkVZtS0-buTLbsXo.png"
+   ]
+  },
+  {
+   "id": "ATWL5eS9",
+   "url": "arsenal-tula",
+   "name": "Arsenal Tula",
+   "link": "/api/flashscore/team/arsenal-tula/ATWL5eS9",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "team",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 158,
+    "name": "Russia",
+    "images": [
+     "https://static.flashscore.com/res/image/data/zNRfWYo1-GjWJhM2E.png",
+     "https://static.flashscore.com/res/image/data/UqRbVh17-GjWJhM2E.png"
+    ],
+    "link": "/api/flashscore/football/russia:158"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/MTmzWlAK-04cZ6kQB.png",
+    "https://static.flashscore.com/res/image/data/6LihxQWg-04cZ6kQB.png",
+    "https://static.flashscore.com/res/image/data/OfyKnYjT-04cZ6kQB.png"
+   ]
+  },
+  {
+   "id": "QXiRKk2P",
+   "url": "arsenal-tula",
+   "name": "Arsenal Tula U19",
+   "link": "/api/flashscore/team/arsenal-tula/QXiRKk2P",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "team",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 158,
+    "name": "Russia",
+    "images": [
+     "https://static.flashscore.com/res/image/data/zNRfWYo1-GjWJhM2E.png",
+     "https://static.flashscore.com/res/image/data/UqRbVh17-GjWJhM2E.png"
+    ],
+    "link": "/api/flashscore/football/russia:158"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/fyOOzg83-61jWC2zC.png",
+    "https://static.flashscore.com/res/image/data/j58GpUyS-61jWC2zC.png",
+    "https://static.flashscore.com/res/image/data/8rz74OS0-61jWC2zC.png"
+   ]
+  },
+  {
+   "id": "ttlzJrzK",
+   "url": "arsenal-tula",
+   "name": "Arsenal Tula U21",
+   "link": "/api/flashscore/team/arsenal-tula/ttlzJrzK",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "team",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 158,
+    "name": "Russia",
+    "images": [
+     "https://static.flashscore.com/res/image/data/zNRfWYo1-GjWJhM2E.png",
+     "https://static.flashscore.com/res/image/data/UqRbVh17-GjWJhM2E.png"
+    ],
+    "link": "/api/flashscore/football/russia:158"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/n1t6ErQt-MwSn15y0.png",
+    "https://static.flashscore.com/res/image/data/YwKhOJg5-MwSn15y0.png",
+    "https://static.flashscore.com/res/image/data/Gt0QoEiT-MwSn15y0.png"
+   ]
+  },
+  {
+   "id": "zoYzAZW6",
+   "url": "arsenal-sarandi",
+   "name": "Arsenal Sarandi",
+   "link": "/api/flashscore/team/arsenal-sarandi/zoYzAZW6",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "team",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 22,
+    "name": "Argentina",
+    "images": [
+     "https://static.flashscore.com/res/image/data/Ea1ZZ85C-WzGSpHzt.png",
+     "https://static.flashscore.com/res/image/data/8M0wZSKI-WzGSpHzt.png"
+    ],
+    "link": "/api/flashscore/football/argentina:22"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/E7ywLASc-v5Re95K4.png",
+    "https://static.flashscore.com/res/image/data/jeHUUodM-v5Re95K4.png",
+    "https://static.flashscore.com/res/image/data/tMJMyf96-v5Re95K4.png"
+   ]
+  },
+  {
+   "id": "pdfO4Tfc",
+   "url": "atletico-arsenal",
+   "name": "Atletico Arsenal",
+   "link": "/api/flashscore/team/atletico-arsenal/pdfO4Tfc",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "team",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 201,
+    "name": "Uruguay",
+    "images": [
+     "https://static.flashscore.com/res/image/data/YwJwn2o1-C2efk5aD.png",
+     "https://static.flashscore.com/res/image/data/S0IsoM07-C2efk5aD.png"
+    ],
+    "link": "/api/flashscore/football/uruguay:201"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/vaftqySc-UgdUJ7c2.png",
+    "https://static.flashscore.com/res/image/data/GnzYhCeM-UgdUJ7c2.png",
+    "https://static.flashscore.com/res/image/data/tQsQaK86-UgdUJ7c2.png"
+   ]
+  },
+  {
+   "id": "C6Xac0g7",
+   "url": "khimik-arsenal",
+   "name": "Khimik-Arsenal",
+   "link": "/api/flashscore/team/khimik-arsenal/C6Xac0g7",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "team",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 158,
+    "name": "Russia",
+    "images": [
+     "https://static.flashscore.com/res/image/data/zNRfWYo1-GjWJhM2E.png",
+     "https://static.flashscore.com/res/image/data/UqRbVh17-GjWJhM2E.png"
+    ],
+    "link": "/api/flashscore/football/russia:158"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/dGQ13eAK-nPVlteN2.png",
+    "https://static.flashscore.com/res/image/data/G2bH9WWg-nPVlteN2.png",
+    "https://static.flashscore.com/res/image/data/bsEoKviT-nPVlteN2.png"
+   ]
+  },
+  {
+   "id": "Cfn4Di6G",
+   "url": "arsenal-tivat",
+   "name": "Arsenal Tivat",
+   "link": "/api/flashscore/team/arsenal-tivat/Cfn4Di6G",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "team",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 133,
+    "name": "Montenegro",
+    "images": [
+     "https://static.flashscore.com/res/image/data/t0jXTSUN-lAak2qGD.png",
+     "https://static.flashscore.com/res/image/data/AZfyTnpU-lAak2qGD.png"
+    ],
+    "link": "/api/flashscore/football/montenegro:133"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/4EKvylhQ-25w9qSfP.png",
+    "https://static.flashscore.com/res/image/data/Y35lsPEa-25w9qSfP.png",
+    "https://static.flashscore.com/res/image/data/UcenlXRq-25w9qSfP.png"
+   ]
+  },
+  {
+   "id": "AcXEhx8N",
+   "url": "fc-arsenali-tbilisi",
+   "name": "Arsenali Tbilisi",
+   "link": "/api/flashscore/team/fc-arsenali-tbilisi/AcXEhx8N",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "team",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 80,
+    "name": "Georgia",
+    "images": [
+     "https://static.flashscore.com/res/image/data/G2dGmnPk-MLYGzKlL.png",
+     "https://static.flashscore.com/res/image/data/APeKn6vd-MLYGzKlL.png"
+    ],
+    "link": "/api/flashscore/football/georgia:80"
+   },
+   "images": []
+  },
+  {
+   "id": "GlzmTk7g",
+   "url": "arsenal-dzyarzhynsk",
+   "name": "Arsenal Dzyarzhynsk 2",
+   "link": "/api/flashscore/team/arsenal-dzyarzhynsk/GlzmTk7g",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "team",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 31,
+    "name": "Belarus",
+    "images": [
+     "https://static.flashscore.com/res/image/data/x6vfdXoI-0MzMGouq.png",
+     "https://static.flashscore.com/res/image/data/WSwbei1O-0MzMGouq.png"
+    ],
+    "link": "/api/flashscore/football/belarus:31"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/6BFSGKnh-vLNbh91E.png",
+    "https://static.flashscore.com/res/image/data/xh5KQeGG-vLNbh91E.png",
+    "https://static.flashscore.com/res/image/data/8x3CX3T0-vLNbh91E.png"
+   ]
+  },
+  {
+   "id": "IVdbFKN6",
+   "url": "arsenal-kiev",
+   "name": "Arsenal Kiev U21",
+   "link": "/api/flashscore/team/arsenal-kiev/IVdbFKN6",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "team",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 195,
+    "name": "Ukraine",
+    "images": [
+     "https://static.flashscore.com/res/image/data/bVmObuQ6-6RNA8w5n.png",
+     "https://static.flashscore.com/res/image/data/hhmScauD-6RNA8w5n.png"
+    ],
+    "link": "/api/flashscore/football/ukraine:195"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/ADXdHQ5n-UJF196M9.png",
+    "https://static.flashscore.com/res/image/data/6a3kEFeM-UJF196M9.png",
+    "https://static.flashscore.com/res/image/data/CvLtY9ne-UJF196M9.png"
+   ]
+  },
+  {
+   "id": "MgkAqSU0",
+   "url": "jk-arsenal",
+   "name": "JK Arsenal",
+   "link": "/api/flashscore/team/jk-arsenal/MgkAqSU0",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "team",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 73,
+    "name": "Estonia",
+    "images": [
+     "https://static.flashscore.com/res/image/data/CjRppqQk-2qtww3Hk.png",
+     "https://static.flashscore.com/res/image/data/6DQlq3ud-2qtww3Hk.png"
+    ],
+    "link": "/api/flashscore/football/estonia:73"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/2VQ5AW9K-CC2MZI0H.png",
+    "https://static.flashscore.com/res/image/data/O2pM3Lh5-CC2MZI0H.png",
+    "https://static.flashscore.com/res/image/data/GfOlRFjT-lxQkIjVq.png"
+   ]
+  },
+  {
+   "id": "8OOTIGIE",
+   "url": "arsenal",
+   "name": "Arsenal U18",
+   "link": "/api/flashscore/team/arsenal/8OOTIGIE",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "team",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 198,
+    "name": "England",
+    "images": [
+     "https://static.flashscore.com/res/image/data/2yGc8QR6-fqCjSvcO.png",
+     "https://static.flashscore.com/res/image/data/dbF17psD-fqCjSvcO.png"
+    ],
+    "link": "/api/flashscore/football/england:198"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/djxGM5jQ-AoPf3VKt.png",
+    "https://static.flashscore.com/res/image/data/M1yYStDa-AoPf3VKt.png",
+    "https://static.flashscore.com/res/image/data/MZCNZlQq-AoPf3VKt.png"
+   ]
+  }
+ ]
+}

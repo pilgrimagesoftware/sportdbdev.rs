@@ -1,0 +1,2364 @@
+{
+ "id": "08NLEo06",
+ "slug": "saka-bukayo",
+ "firstName": "Bukayo",
+ "lastName": "Saka",
+ "teamName": "Arsenal",
+ "photo": "https://static.flashscore.com/res/image/data/pCHmmTYA-jqeVfCId.png",
+ "teamSlug": "arsenal",
+ "teamId": "hA1Zm19f",
+ "position": "",
+ "dob": "2001-09-05",
+ "marketValue": "€112.3m",
+ "contractExpires": "Contract expires: 30.06.2030",
+ "playerStatus": "ACTIVE",
+ "countryName": "England",
+ "countrySlug": "england",
+ "countryId": "",
+ "careers": {
+  "league": [
+   {
+    "season": "2026-2027",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "Premier League",
+    "competitionSlug": "premier-league",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.3
+     },
+     {
+      "name": "Matches Played",
+      "value": 7
+     },
+     {
+      "name": "Goals Scored",
+      "value": 3
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2025-2026",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "Premier League",
+    "competitionSlug": "premier-league",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.4
+     },
+     {
+      "name": "Matches Played",
+      "value": 31
+     },
+     {
+      "name": "Goals Scored",
+      "value": 7
+     },
+     {
+      "name": "Assists",
+      "value": 5
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 2
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2024-2025",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "Premier League",
+    "competitionSlug": "premier-league",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.4
+     },
+     {
+      "name": "Matches Played",
+      "value": 25
+     },
+     {
+      "name": "Goals Scored",
+      "value": 6
+     },
+     {
+      "name": "Assists",
+      "value": 10
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 3
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2023-2024",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "Premier League",
+    "competitionSlug": "premier-league",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.7
+     },
+     {
+      "name": "Matches Played",
+      "value": 35
+     },
+     {
+      "name": "Goals Scored",
+      "value": 16
+     },
+     {
+      "name": "Assists",
+      "value": 9
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 4
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2022-2023",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "Premier League",
+    "competitionSlug": "premier-league",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.4
+     },
+     {
+      "name": "Matches Played",
+      "value": 38
+     },
+     {
+      "name": "Goals Scored",
+      "value": 14
+     },
+     {
+      "name": "Assists",
+      "value": 11
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 6
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2021-2022",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "Premier League",
+    "competitionSlug": "premier-league",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.3
+     },
+     {
+      "name": "Matches Played",
+      "value": 38
+     },
+     {
+      "name": "Goals Scored",
+      "value": 11
+     },
+     {
+      "name": "Assists",
+      "value": 7
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 6
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2020-2021",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "Premier League",
+    "competitionSlug": "premier-league",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.1
+     },
+     {
+      "name": "Matches Played",
+      "value": 32
+     },
+     {
+      "name": "Goals Scored",
+      "value": 5
+     },
+     {
+      "name": "Assists",
+      "value": 3
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 1
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2019-2020",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "Premier League",
+    "competitionSlug": "premier-league",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 6.9
+     },
+     {
+      "name": "Matches Played",
+      "value": 26
+     },
+     {
+      "name": "Goals Scored",
+      "value": 1
+     },
+     {
+      "name": "Assists",
+      "value": 5
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 6
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2019-2020",
+    "teamName": "Arsenal U23",
+    "teamSlug": "arsenal",
+    "teamId": "MDWFGZtm",
+    "competitionName": "Premier League 2",
+    "competitionSlug": "premier-league-2",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 0
+     },
+     {
+      "name": "Matches Played",
+      "value": 1
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2018-2019",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "Premier League",
+    "competitionSlug": "premier-league",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 0
+     },
+     {
+      "name": "Matches Played",
+      "value": 1
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2018-2019",
+    "teamName": "Arsenal U18",
+    "teamSlug": "arsenal",
+    "teamId": "8OOTIGIE",
+    "competitionName": "Premier League U18",
+    "competitionSlug": "premier-league-u18",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 0
+     },
+     {
+      "name": "Matches Played",
+      "value": 3
+     },
+     {
+      "name": "Goals Scored",
+      "value": 5
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2018-2019",
+    "teamName": "Arsenal U23",
+    "teamSlug": "arsenal",
+    "teamId": "MDWFGZtm",
+    "competitionName": "Premier League 2",
+    "competitionSlug": "premier-league-2",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 0
+     },
+     {
+      "name": "Matches Played",
+      "value": 20
+     },
+     {
+      "name": "Goals Scored",
+      "value": 5
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   }
+  ],
+  "nationalCups": [
+   {
+    "season": "2026",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "FA Community Shield",
+    "competitionSlug": "fa-community-shield",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 6.6
+     },
+     {
+      "name": "Matches Played",
+      "value": 1
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2025-2026",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "FA Cup",
+    "competitionSlug": "fa-cup",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 6.9
+     },
+     {
+      "name": "Matches Played",
+      "value": 2
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2025-2026",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "EFL Cup",
+    "competitionSlug": "efl-cup",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 6.6
+     },
+     {
+      "name": "Matches Played",
+      "value": 5
+     },
+     {
+      "name": "Goals Scored",
+      "value": 1
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2024-2025",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "EFL Cup",
+    "competitionSlug": "efl-cup",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.5
+     },
+     {
+      "name": "Matches Played",
+      "value": 3
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 1
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2023-2024",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "FA Cup",
+    "competitionSlug": "fa-cup",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 6.7
+     },
+     {
+      "name": "Matches Played",
+      "value": 1
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2023-2024",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "EFL Cup",
+    "competitionSlug": "efl-cup",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 6.5
+     },
+     {
+      "name": "Matches Played",
+      "value": 1
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2023",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "FA Community Shield",
+    "competitionSlug": "fa-community-shield",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.5
+     },
+     {
+      "name": "Matches Played",
+      "value": 1
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 1
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2022-2023",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "FA Cup",
+    "competitionSlug": "fa-cup",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 0
+     },
+     {
+      "name": "Matches Played",
+      "value": 2
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2021-2022",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "FA Cup",
+    "competitionSlug": "fa-cup",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 0
+     },
+     {
+      "name": "Matches Played",
+      "value": 1
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2021-2022",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "EFL Cup",
+    "competitionSlug": "efl-cup",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 0
+     },
+     {
+      "name": "Matches Played",
+      "value": 4
+     },
+     {
+      "name": "Goals Scored",
+      "value": 1
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2020-2021",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "FA Cup",
+    "competitionSlug": "fa-cup",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 0
+     },
+     {
+      "name": "Matches Played",
+      "value": 2
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2020-2021",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "EFL Cup",
+    "competitionSlug": "efl-cup",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 0
+     },
+     {
+      "name": "Matches Played",
+      "value": 2
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2020",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "FA Community Shield",
+    "competitionSlug": "fa-community-shield",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.7
+     },
+     {
+      "name": "Matches Played",
+      "value": 1
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 1
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2019-2020",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "FA Cup",
+    "competitionSlug": "fa-cup",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 0
+     },
+     {
+      "name": "Matches Played",
+      "value": 4
+     },
+     {
+      "name": "Goals Scored",
+      "value": 1
+     },
+     {
+      "name": "Assists",
+      "value": 1
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2019-2020",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "EFL Cup",
+    "competitionSlug": "efl-cup",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 0
+     },
+     {
+      "name": "Matches Played",
+      "value": 2
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 1
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2018-2019",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "FA Cup",
+    "competitionSlug": "fa-cup",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 0
+     },
+     {
+      "name": "Matches Played",
+      "value": 1
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2018-2019",
+    "teamName": "Arsenal U21",
+    "teamSlug": "arsenal",
+    "teamId": "ngXZTiDH",
+    "competitionName": "EFL Trophy",
+    "competitionSlug": "efl-trophy",
+    "countrySlug": "england",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 0
+     },
+     {
+      "name": "Matches Played",
+      "value": 4
+     },
+     {
+      "name": "Goals Scored",
+      "value": 1
+     },
+     {
+      "name": "Assists",
+      "value": null
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   }
+  ],
+  "internationalCups": [
+   {
+    "season": "2026-2027",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "Champions League",
+    "competitionSlug": "champions-league",
+    "countrySlug": "europe",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.8
+     },
+     {
+      "name": "Matches Played",
+      "value": 3
+     },
+     {
+      "name": "Goals Scored",
+      "value": 1
+     },
+     {
+      "name": "Assists",
+      "value": 1
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2025-2026",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "Champions League",
+    "competitionSlug": "champions-league",
+    "countrySlug": "europe",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7
+     },
+     {
+      "name": "Matches Played",
+      "value": 11
+     },
+     {
+      "name": "Goals Scored",
+      "value": 3
+     },
+     {
+      "name": "Assists",
+      "value": 2
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 1
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2024-2025",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "Champions League",
+    "competitionSlug": "champions-league",
+    "countrySlug": "europe",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.6
+     },
+     {
+      "name": "Matches Played",
+      "value": 9
+     },
+     {
+      "name": "Goals Scored",
+      "value": 6
+     },
+     {
+      "name": "Assists",
+      "value": 2
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 2
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2023-2024",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "Champions League",
+    "competitionSlug": "champions-league",
+    "countrySlug": "europe",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 8
+     },
+     {
+      "name": "Matches Played",
+      "value": 9
+     },
+     {
+      "name": "Goals Scored",
+      "value": 4
+     },
+     {
+      "name": "Assists",
+      "value": 4
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2022-2023",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "Europa League",
+    "competitionSlug": "europa-league",
+    "countrySlug": "europe",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7
+     },
+     {
+      "name": "Matches Played",
+      "value": 8
+     },
+     {
+      "name": "Goals Scored",
+      "value": 1
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 1
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2020-2021",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "Europa League",
+    "competitionSlug": "europa-league",
+    "countrySlug": "europe",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.4
+     },
+     {
+      "name": "Matches Played",
+      "value": 9
+     },
+     {
+      "name": "Goals Scored",
+      "value": 2
+     },
+     {
+      "name": "Assists",
+      "value": 3
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 1
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2019-2020",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "Europa League",
+    "competitionSlug": "europa-league",
+    "countrySlug": "europe",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.8
+     },
+     {
+      "name": "Matches Played",
+      "value": 6
+     },
+     {
+      "name": "Goals Scored",
+      "value": 2
+     },
+     {
+      "name": "Assists",
+      "value": 3
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2018-2019",
+    "teamName": "Arsenal",
+    "teamSlug": "arsenal",
+    "teamId": "hA1Zm19f",
+    "competitionName": "Europa League",
+    "competitionSlug": "europa-league",
+    "countrySlug": "europe",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.5
+     },
+     {
+      "name": "Matches Played",
+      "value": 2
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   }
+  ],
+  "nationalTeams": [
+   {
+    "season": "2026-2027",
+    "teamName": "England",
+    "teamSlug": "england",
+    "teamId": "j9N9ZNFA",
+    "competitionName": "UEFA Nations League",
+    "competitionSlug": "uefa-nations-league",
+    "countrySlug": "europe",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.4
+     },
+     {
+      "name": "Matches Played",
+      "value": 3
+     },
+     {
+      "name": "Goals Scored",
+      "value": 2
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2026",
+    "teamName": "England",
+    "teamSlug": "england",
+    "teamId": "j9N9ZNFA",
+    "competitionName": "World Championship",
+    "competitionSlug": "world-championship",
+    "countrySlug": "world",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.4
+     },
+     {
+      "name": "Matches Played",
+      "value": 7
+     },
+     {
+      "name": "Goals Scored",
+      "value": 3
+     },
+     {
+      "name": "Assists",
+      "value": 3
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2026",
+    "teamName": "England",
+    "teamSlug": "england",
+    "teamId": "j9N9ZNFA",
+    "competitionName": "Friendly International",
+    "competitionSlug": "friendly-international",
+    "countrySlug": "world",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.1
+     },
+     {
+      "name": "Matches Played",
+      "value": 1
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2026",
+    "teamName": "England",
+    "teamSlug": "england",
+    "teamId": "j9N9ZNFA",
+    "competitionName": "World Championship - Qualification",
+    "competitionSlug": "world-championship",
+    "countrySlug": "world",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.4
+     },
+     {
+      "name": "Matches Played",
+      "value": 3
+     },
+     {
+      "name": "Goals Scored",
+      "value": 1
+     },
+     {
+      "name": "Assists",
+      "value": 1
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2025",
+    "teamName": "England",
+    "teamSlug": "england",
+    "teamId": "j9N9ZNFA",
+    "competitionName": "Friendly International",
+    "competitionSlug": "friendly-international",
+    "countrySlug": "world",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.1
+     },
+     {
+      "name": "Matches Played",
+      "value": 2
+     },
+     {
+      "name": "Goals Scored",
+      "value": 1
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2024-2025",
+    "teamName": "England",
+    "teamSlug": "england",
+    "teamId": "j9N9ZNFA",
+    "competitionName": "UEFA Nations League",
+    "competitionSlug": "uefa-nations-league",
+    "countrySlug": "europe",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.1
+     },
+     {
+      "name": "Matches Played",
+      "value": 3
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 1
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2024",
+    "teamName": "England",
+    "teamSlug": "england",
+    "teamId": "j9N9ZNFA",
+    "competitionName": "Euro",
+    "competitionSlug": "euro",
+    "countrySlug": "europe",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.5
+     },
+     {
+      "name": "Matches Played",
+      "value": 7
+     },
+     {
+      "name": "Goals Scored",
+      "value": 1
+     },
+     {
+      "name": "Assists",
+      "value": 1
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 1
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2024",
+    "teamName": "England",
+    "teamSlug": "england",
+    "teamId": "j9N9ZNFA",
+    "competitionName": "Friendly International",
+    "competitionSlug": "friendly-international",
+    "countrySlug": "world",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 6.6
+     },
+     {
+      "name": "Matches Played",
+      "value": 1
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2024",
+    "teamName": "England",
+    "teamSlug": "england",
+    "teamId": "j9N9ZNFA",
+    "competitionName": "Euro - Qualification",
+    "competitionSlug": "euro",
+    "countrySlug": "europe",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.9
+     },
+     {
+      "name": "Matches Played",
+      "value": 7
+     },
+     {
+      "name": "Goals Scored",
+      "value": 4
+     },
+     {
+      "name": "Assists",
+      "value": 3
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2023",
+    "teamName": "England",
+    "teamSlug": "england",
+    "teamId": "j9N9ZNFA",
+    "competitionName": "Friendly International",
+    "competitionSlug": "friendly-international",
+    "countrySlug": "world",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 6.8
+     },
+     {
+      "name": "Matches Played",
+      "value": 1
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2022-2023",
+    "teamName": "England",
+    "teamSlug": "england",
+    "teamId": "j9N9ZNFA",
+    "competitionName": "UEFA Nations League",
+    "competitionSlug": "uefa-nations-league",
+    "countrySlug": "europe",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 6.5
+     },
+     {
+      "name": "Matches Played",
+      "value": 6
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 1
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2022",
+    "teamName": "England",
+    "teamSlug": "england",
+    "teamId": "j9N9ZNFA",
+    "competitionName": "World Cup",
+    "competitionSlug": "world-championship",
+    "countrySlug": "world",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.7
+     },
+     {
+      "name": "Matches Played",
+      "value": 4
+     },
+     {
+      "name": "Goals Scored",
+      "value": 3
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2022",
+    "teamName": "England",
+    "teamSlug": "england",
+    "teamId": "j9N9ZNFA",
+    "competitionName": "World Cup - Qualification",
+    "competitionSlug": "world-championship",
+    "countrySlug": "world",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.7
+     },
+     {
+      "name": "Matches Played",
+      "value": 5
+     },
+     {
+      "name": "Goals Scored",
+      "value": 3
+     },
+     {
+      "name": "Assists",
+      "value": 2
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2021",
+    "teamName": "England",
+    "teamSlug": "england",
+    "teamId": "j9N9ZNFA",
+    "competitionName": "Friendly International",
+    "competitionSlug": "friendly-international",
+    "countrySlug": "world",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 0
+     },
+     {
+      "name": "Matches Played",
+      "value": 1
+     },
+     {
+      "name": "Goals Scored",
+      "value": 1
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2021",
+    "teamName": "England U21",
+    "teamSlug": "england",
+    "teamId": "zkytYbUh",
+    "competitionName": "Euro U21 - Qualification",
+    "competitionSlug": "euro-u21",
+    "countrySlug": "europe",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 0
+     },
+     {
+      "name": "Matches Played",
+      "value": 1
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2020-2021",
+    "teamName": "England",
+    "teamSlug": "england",
+    "teamId": "j9N9ZNFA",
+    "competitionName": "UEFA Nations League",
+    "competitionSlug": "uefa-nations-league",
+    "countrySlug": "europe",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7.2
+     },
+     {
+      "name": "Matches Played",
+      "value": 2
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2020",
+    "teamName": "England",
+    "teamSlug": "england",
+    "teamId": "j9N9ZNFA",
+    "competitionName": "Euro",
+    "competitionSlug": "euro",
+    "countrySlug": "europe",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 7
+     },
+     {
+      "name": "Matches Played",
+      "value": 4
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 1
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2020",
+    "teamName": "England",
+    "teamSlug": "england",
+    "teamId": "j9N9ZNFA",
+    "competitionName": "Friendly International",
+    "competitionSlug": "friendly-international",
+    "countrySlug": "world",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 0
+     },
+     {
+      "name": "Matches Played",
+      "value": 2
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2020",
+    "teamName": "England U19",
+    "teamSlug": "england",
+    "teamId": "YsbduoAB",
+    "competitionName": "Euro U19 - Qualification",
+    "competitionSlug": "euro-u19",
+    "countrySlug": "europe",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 0
+     },
+     {
+      "name": "Matches Played",
+      "value": 2
+     },
+     {
+      "name": "Goals Scored",
+      "value": 1
+     },
+     {
+      "name": "Assists",
+      "value": 1
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2019",
+    "teamName": "England U19",
+    "teamSlug": "england",
+    "teamId": "YsbduoAB",
+    "competitionName": "Friendly International",
+    "competitionSlug": "friendly-international",
+    "countrySlug": "world",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 0
+     },
+     {
+      "name": "Matches Played",
+      "value": 1
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": null
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2019",
+    "teamName": "England U19",
+    "teamSlug": "england",
+    "teamId": "YsbduoAB",
+    "competitionName": "Euro U19 - Qualification",
+    "competitionSlug": "euro-u19",
+    "countrySlug": "europe",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 0
+     },
+     {
+      "name": "Matches Played",
+      "value": 6
+     },
+     {
+      "name": "Goals Scored",
+      "value": 3
+     },
+     {
+      "name": "Assists",
+      "value": null
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "season": "2018",
+    "teamName": "England U17",
+    "teamSlug": "england",
+    "teamId": "xhzyM6kJ",
+    "competitionName": "Euro U17",
+    "competitionSlug": "euro-u17",
+    "countrySlug": "europe",
+    "countryId": "",
+    "stats": [
+     {
+      "name": "Rating",
+      "value": 0
+     },
+     {
+      "name": "Matches Played",
+      "value": 5
+     },
+     {
+      "name": "Goals Scored",
+      "value": 0
+     },
+     {
+      "name": "Assists",
+      "value": 0
+     },
+     {
+      "name": "Yellow Cards",
+      "value": 0
+     },
+     {
+      "name": "Red Cards",
+      "value": 0
+     }
+    ]
+   }
+  ]
+ },
+ "injuries": [
+  {
+   "from": "2026-10-22",
+   "until": "2027-01-02",
+   "name": "Thigh Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2026-03-23",
+   "until": "2026-04-24",
+   "name": "Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2026-02-23",
+   "until": "2026-02-27",
+   "name": "Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2026-01-29",
+   "until": "2026-02-11",
+   "name": "Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2025-08-24",
+   "until": "2025-09-20",
+   "name": "Thigh Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2025-04-09",
+   "until": "2025-04-11",
+   "name": "Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2024-12-21",
+   "until": "2025-03-31",
+   "name": "Thigh Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2024-11-11",
+   "until": "2024-11-22",
+   "name": "Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2024-10-11",
+   "until": "2024-10-26",
+   "name": "Muscle Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2024-09-16",
+   "until": "2024-09-18",
+   "name": "Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2024-05-19",
+   "until": "2024-06-06",
+   "name": "Muscle Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2024-04-15",
+   "until": "2024-04-16",
+   "name": "Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2024-04-01",
+   "until": "2024-04-05",
+   "name": "Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2024-03-13",
+   "until": "2024-03-30",
+   "name": "Thigh Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2024-03-08",
+   "until": "2024-03-09",
+   "name": "Illness",
+   "isCurrent": false
+  },
+  {
+   "from": "2023-11-09",
+   "until": "2023-11-10",
+   "name": "Ankle Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2023-10-04",
+   "until": "2023-10-20",
+   "name": "Leg Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2023-06-17",
+   "until": "2023-06-18",
+   "name": "Ankle Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2023-05-21",
+   "until": "2023-05-27",
+   "name": "Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2022-10-31",
+   "until": "2022-11-02",
+   "name": "Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2022-10-21",
+   "until": "2022-10-22",
+   "name": "Knock",
+   "isCurrent": false
+  },
+  {
+   "from": "2022-04-24",
+   "until": "2022-04-30",
+   "name": "Thigh Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2022-03-24",
+   "until": "2022-03-31",
+   "name": "Illness",
+   "isCurrent": false
+  },
+  {
+   "from": "2022-01-14",
+   "until": "2022-01-19",
+   "name": "Muscle Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2021-11-28",
+   "until": "2021-12-01",
+   "name": "Muscle Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2021-10-21",
+   "until": "2021-10-21",
+   "name": "Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2021-07-02",
+   "until": "2021-07-05",
+   "name": "Knock",
+   "isCurrent": false
+  },
+  {
+   "from": "2021-06-06",
+   "until": "2021-06-12",
+   "name": "Hip Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2021-04-12",
+   "until": "2021-04-14",
+   "name": "Thigh Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2021-03-22",
+   "until": "2021-04-07",
+   "name": "Thigh Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2021-03-15",
+   "until": "2021-03-20",
+   "name": "Thigh Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2021-01-30",
+   "until": "2021-02-01",
+   "name": "Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2020-12-30",
+   "until": "2021-01-01",
+   "name": "Knock",
+   "isCurrent": false
+  },
+  {
+   "from": "2020-11-23",
+   "until": "2020-11-28",
+   "name": "Knee Injury",
+   "isCurrent": false
+  },
+  {
+   "from": "2019-11-17",
+   "until": "2019-11-27",
+   "name": "Knee Injury",
+   "isCurrent": false
+  }
+ ]
+}
