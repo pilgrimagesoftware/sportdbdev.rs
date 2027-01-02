@@ -1,0 +1,395 @@
+{
+ "homeId": "69ZiU2Om",
+ "homeSlug": "fulham",
+ "homeName": "Fulham",
+ "homeLogo": "https://static.flashscore.com/res/image/data/naaAVOzB-ImMEe0UF.png",
+ "awayId": "hA1Zm19f",
+ "awaySlug": "arsenal",
+ "awayName": "Arsenal",
+ "awayLogo": "https://static.flashscore.com/res/image/data/pfchdCg5-vcNAdtF9.png",
+ "referee": "Pawson C.",
+ "venue": "Craven Cottage",
+ "venueCity": "London",
+ "attendance": "27 568",
+ "capacity": "28 107",
+ "events": [
+  {
+   "awayScore": "0",
+   "eventId": "dbbEtNbD",
+   "homeScore": "1",
+   "incidentCommentary": "Goal! Calvin Bassey (Fulham) fires the rebound into the middle of the goal after the ball breaks to him in the box. The score is 1:0.",
+   "incidentHalf": "1",
+   "incidentPlayerId": "faJVc0Mk",
+   "incidentPlayerName": "Bassey C.",
+   "incidentPlayerUrl": "/player/bassey-calvin/faJVc0Mk/",
+   "incidentSide": "1",
+   "incidentTime": "12'",
+   "incidentType": "3",
+   "incidentTypeName": "Goal"
+  },
+  {
+   "awayScore": "1",
+   "eventId": "KdLUpny2",
+   "homeScore": "1",
+   "incidentCommentary": [
+    "Piero Hincapie (Arsenal) receives a killer pass and scores a great goal after finding the back of the net with a simple finish!",
+    ""
+   ],
+   "incidentHalf": "1",
+   "incidentPlayerId": [
+    "2TTElOLP",
+    "Ac57P9Pt"
+   ],
+   "incidentPlayerName": [
+    "Hincapie P.",
+    "Madueke N."
+   ],
+   "incidentPlayerUrl": [
+    "/player/hincapie-pedro/2TTElOLP/",
+    "/player/madueke-chukwunonso/Ac57P9Pt/"
+   ],
+   "incidentSide": "2",
+   "incidentTime": "20'",
+   "incidentType": [
+    "3",
+    "8"
+   ],
+   "incidentTypeName": [
+    "Goal",
+    "Assistance"
+   ]
+  },
+  {
+   "awayScore": "2",
+   "eventId": "0dvEQOGD",
+   "homeScore": "1",
+   "incidentCommentary": [
+    "Goal! Kai Havertz plays a simple square pass into the feet of Christos Tzolis (Arsenal) in the box, who composes himself and lashes the ball low into the middle of the goal. 1:2.",
+    ""
+   ],
+   "incidentHalf": "1",
+   "incidentPlayerId": [
+    "484Acu9H",
+    "rH8BZWiI"
+   ],
+   "incidentPlayerName": [
+    "Tzolis C.",
+    "Havertz K."
+   ],
+   "incidentPlayerUrl": [
+    "/player/tzolis-christos/484Acu9H/",
+    "/player/havertz-kai/rH8BZWiI/"
+   ],
+   "incidentSide": "2",
+   "incidentTime": "41'",
+   "incidentType": [
+    "3",
+    "8"
+   ],
+   "incidentTypeName": [
+    "Goal",
+    "Assistance"
+   ]
+  },
+  {
+   "eventId": "bomRNZTO",
+   "incidentCommentary": [
+    "",
+    "The substitution has been made. Kevin has replaced Kenny Tete (Fulham)."
+   ],
+   "incidentHalf": "2",
+   "incidentPlayerId": [
+    "ILahlAf4",
+    "0hdGrA8L"
+   ],
+   "incidentPlayerName": [
+    "Tete K.",
+    "Kevin"
+   ],
+   "incidentPlayerUrl": [
+    "/player/tete-kenny/ILahlAf4/",
+    "/player/kevin/0hdGrA8L/"
+   ],
+   "incidentSide": "1",
+   "incidentTime": "66'",
+   "incidentType": [
+    "6",
+    "7"
+   ],
+   "incidentTypeName": [
+    "Substitution - Out",
+    "Substitution - In"
+   ]
+  },
+  {
+   "eventId": "WfaxnEEq",
+   "incidentCommentary": [
+    "",
+    "The referee signals a substitution. Max Dowman (Arsenal) is brought on as a substitute for Noni Madueke."
+   ],
+   "incidentHalf": "2",
+   "incidentPlayerId": [
+    "Ac57P9Pt",
+    "WzLvGkGO"
+   ],
+   "incidentPlayerName": [
+    "Madueke N.",
+    "Dowman M."
+   ],
+   "incidentPlayerUrl": [
+    "/player/madueke-chukwunonso/Ac57P9Pt/",
+    "/player/max-dowman/WzLvGkGO/"
+   ],
+   "incidentSide": "2",
+   "incidentTime": "77'",
+   "incidentType": [
+    "6",
+    "7"
+   ],
+   "incidentTypeName": [
+    "Substitution - Out",
+    "Substitution - In"
+   ]
+  },
+  {
+   "eventId": "48cpphqd",
+   "incidentCommentary": [
+    "",
+    "Here is a change. Kai Havertz is going off and Mikel Arteta gives the last tactical orders to Viktor Gyokeres (Arsenal)."
+   ],
+   "incidentHalf": "2",
+   "incidentPlayerId": [
+    "rH8BZWiI",
+    "zaBZ1xIk"
+   ],
+   "incidentPlayerName": [
+    "Havertz K.",
+    "Gyokeres V."
+   ],
+   "incidentPlayerUrl": [
+    "/player/havertz-kai/rH8BZWiI/",
+    "/player/gyokeres-viktor/zaBZ1xIk/"
+   ],
+   "incidentSide": "2",
+   "incidentTime": "77'",
+   "incidentType": [
+    "6",
+    "7"
+   ],
+   "incidentTypeName": [
+    "Substitution - Out",
+    "Substitution - In"
+   ]
+  },
+  {
+   "eventId": "dztwmqyA",
+   "incidentCommentary": [
+    "",
+    "The substitution is prepared. Gonzalo Garcia (Fulham) joins the action as a substitute, replacing Tom Cairney."
+   ],
+   "incidentHalf": "2",
+   "incidentPlayerId": [
+    "Uqxm6DaI",
+    "pWxyEyDA"
+   ],
+   "incidentPlayerName": [
+    "Cairney T.",
+    "Garcia G."
+   ],
+   "incidentPlayerUrl": [
+    "/player/cairney-tom/Uqxm6DaI/",
+    "/player/garcia-gonzalo/pWxyEyDA/"
+   ],
+   "incidentSide": "1",
+   "incidentTime": "79'",
+   "incidentType": [
+    "6",
+    "7"
+   ],
+   "incidentTypeName": [
+    "Substitution - Out",
+    "Substitution - In"
+   ]
+  },
+  {
+   "eventId": "nTSNidbB",
+   "incidentCommentary": "Craig Pawson shows a yellow card to Antonee Robinson (Fulham) for a tough tackle.",
+   "incidentHalf": "2",
+   "incidentPlayerId": "ppHdaUtm",
+   "incidentPlayerName": "Robinson A.",
+   "incidentPlayerUrl": "/player/robinson-antonee/ppHdaUtm/",
+   "incidentSide": "1",
+   "incidentSubtype": "18",
+   "incidentSubtypeName": "Roughing",
+   "incidentTime": "83'",
+   "incidentType": "1",
+   "incidentTypeName": "Yellow Card"
+  },
+  {
+   "eventId": "fTr6MSKa",
+   "incidentCommentary": [
+    "",
+    "A substitution has been made. Shea Charles is replaced by Hugo Larsson (Fulham)."
+   ],
+   "incidentHalf": "2",
+   "incidentPlayerId": [
+    "8xIbHy74",
+    "K89S36S5"
+   ],
+   "incidentPlayerName": [
+    "Charles S.",
+    "Larsson H."
+   ],
+   "incidentPlayerUrl": [
+    "/player/charles-shea/8xIbHy74/",
+    "/player/larsson-hugo/K89S36S5/"
+   ],
+   "incidentSide": "1",
+   "incidentTime": "83'",
+   "incidentType": [
+    "6",
+    "7"
+   ],
+   "incidentTypeName": [
+    "Substitution - Out",
+    "Substitution - In"
+   ]
+  },
+  {
+   "eventId": "QDtEK6kC",
+   "incidentCommentary": [
+    "",
+    "Alvaro Arbeloa has decided to introduce fresh legs, with Emile Smith Rowe (Fulham) replacing Alex Iwobi."
+   ],
+   "incidentHalf": "2",
+   "incidentPlayerId": [
+    "2L5gbR8M",
+    "fsJB9j4d"
+   ],
+   "incidentPlayerName": [
+    "Iwobi A.",
+    "Smith Rowe E."
+   ],
+   "incidentPlayerUrl": [
+    "/player/iwobi-alex/2L5gbR8M/",
+    "/player/smith-rowe-emile/fsJB9j4d/"
+   ],
+   "incidentSide": "1",
+   "incidentTime": "83'",
+   "incidentType": [
+    "6",
+    "7"
+   ],
+   "incidentTypeName": [
+    "Substitution - Out",
+    "Substitution - In"
+   ]
+  },
+  {
+   "eventId": "GIkBp9RO",
+   "incidentCommentary": [
+    "",
+    "Substitution. Christos Tzolis walks off the pitch and Eberechi Eze (Arsenal) comes on as a substitute."
+   ],
+   "incidentHalf": "2",
+   "incidentPlayerId": [
+    "484Acu9H",
+    "Stf4BYFn"
+   ],
+   "incidentPlayerName": [
+    "Tzolis C.",
+    "Eze E."
+   ],
+   "incidentPlayerUrl": [
+    "/player/tzolis-christos/484Acu9H/",
+    "/player/eze-eberechi/Stf4BYFn/"
+   ],
+   "incidentSide": "2",
+   "incidentTime": "84'",
+   "incidentType": [
+    "6",
+    "7"
+   ],
+   "incidentTypeName": [
+    "Substitution - Out",
+    "Substitution - In"
+   ]
+  },
+  {
+   "eventId": "tpFMTJo9",
+   "incidentCommentary": [
+    "",
+    "The referee stops play so that a substitution can be made and Declan Rice leaves the pitch and Martin Zubimendi (Arsenal) comes on."
+   ],
+   "incidentHalf": "2",
+   "incidentPlayerId": [
+    "zkQ8Cm6n",
+    "fNI6Gsdr"
+   ],
+   "incidentPlayerName": [
+    "Rice D.",
+    "Zubimendi M."
+   ],
+   "incidentPlayerUrl": [
+    "/player/rice-declan/zkQ8Cm6n/",
+    "/player/zubimendi-martin/fNI6Gsdr/"
+   ],
+   "incidentSide": "2",
+   "incidentTime": "84'",
+   "incidentType": [
+    "6",
+    "7"
+   ],
+   "incidentTypeName": [
+    "Substitution - Out",
+    "Substitution - In"
+   ]
+  },
+  {
+   "eventId": "SSZSkYwo",
+   "incidentCommentary": "Jurrien Timber (Arsenal) can't expect anything else than a yellow card for his hard tackle. And a yellow it is. Craig Pawson didn't think twice about pulling it out of his pocket.",
+   "incidentHalf": "2",
+   "incidentPlayerId": "hSaoLOM4",
+   "incidentPlayerName": "Timber J.",
+   "incidentPlayerUrl": "/player/timber-jurrien/hSaoLOM4/",
+   "incidentSide": "2",
+   "incidentSubtype": "21",
+   "incidentSubtypeName": "Tripping",
+   "incidentTime": "86'",
+   "incidentType": "1",
+   "incidentTypeName": "Yellow Card"
+  },
+  {
+   "eventId": "8MRBc2no",
+   "feedSignature": "",
+   "incidentAddedTime": "4",
+   "incidentCommentary": [
+    "",
+    "We are about to witness a subsitution. Ezri Konsa (Arsenal) for Martin Odegaard."
+   ],
+   "incidentHalf": "2",
+   "incidentPlayerId": [
+    "ID32TGhp",
+    "4CQLQWTa"
+   ],
+   "incidentPlayerName": [
+    "Odegaard M.",
+    "Konsa E."
+   ],
+   "incidentPlayerUrl": [
+    "/player/odegaard-martin/ID32TGhp/",
+    "/player/konsa-ezri/4CQLQWTa/"
+   ],
+   "incidentSide": "2",
+   "incidentTime": "90+4'",
+   "incidentType": [
+    "6",
+    "7"
+   ],
+   "incidentTypeName": [
+    "Substitution - Out",
+    "Substitution - In"
+   ]
+  }
+ ]
+}

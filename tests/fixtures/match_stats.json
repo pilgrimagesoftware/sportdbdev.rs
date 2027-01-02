@@ -1,0 +1,731 @@
+[
+ {
+  "period": "Match",
+  "stats": [
+   {
+    "awayValue": "3.04",
+    "homeValue": "1.15",
+    "statId": "432",
+    "statName": "Expected goals (xG)"
+   },
+   {
+    "awayValue": "56%",
+    "homeValue": "44%",
+    "statId": "12",
+    "statName": "Ball possession"
+   },
+   {
+    "awayValue": "15",
+    "homeValue": "8",
+    "statId": "34",
+    "statName": "Total shots"
+   },
+   {
+    "awayValue": "8",
+    "homeValue": "1",
+    "statId": "13",
+    "statName": "Shots on target"
+   },
+   {
+    "awayValue": "5",
+    "homeValue": "2",
+    "statId": "459",
+    "statName": "Big chances"
+   },
+   {
+    "awayValue": "5",
+    "homeValue": "1",
+    "statId": "16",
+    "statName": "Corner kicks"
+   },
+   {
+    "awayValue": "86% (485/562)",
+    "homeValue": "78% (344/439)",
+    "statId": "342",
+    "statName": "Passes"
+   },
+   {
+    "awayValue": "1",
+    "homeValue": "1",
+    "statId": "23",
+    "statName": "Yellow cards"
+   },
+   {
+    "awayValue": "3.04",
+    "homeValue": "1.15",
+    "statId": "432",
+    "statName": "Expected goals (xG)"
+   },
+   {
+    "awayValue": "3.10",
+    "homeValue": "0.83",
+    "statId": "499",
+    "statName": "xG on target (xGOT)"
+   },
+   {
+    "awayValue": "15",
+    "homeValue": "8",
+    "statId": "34",
+    "statName": "Total shots"
+   },
+   {
+    "awayValue": "8",
+    "homeValue": "1",
+    "statId": "13",
+    "statName": "Shots on target"
+   },
+   {
+    "awayValue": "4",
+    "homeValue": "5",
+    "statId": "14",
+    "statName": "Shots off target"
+   },
+   {
+    "awayValue": "3",
+    "homeValue": "2",
+    "statId": "158",
+    "statName": "Blocked shots"
+   },
+   {
+    "awayValue": "12",
+    "homeValue": "5",
+    "statId": "461",
+    "statName": "Shots inside the box"
+   },
+   {
+    "awayValue": "3",
+    "homeValue": "3",
+    "statId": "463",
+    "statName": "Shots outside the box"
+   },
+   {
+    "awayValue": "0",
+    "homeValue": "1",
+    "statId": "457",
+    "statName": "Hit the woodwork"
+   },
+   {
+    "awayValue": "5",
+    "homeValue": "2",
+    "statId": "459",
+    "statName": "Big chances"
+   },
+   {
+    "awayValue": "5",
+    "homeValue": "1",
+    "statId": "16",
+    "statName": "Corner kicks"
+   },
+   {
+    "awayValue": "29",
+    "homeValue": "13",
+    "statId": "471",
+    "statName": "Touches in opposition box"
+   },
+   {
+    "awayValue": "1",
+    "homeValue": "0",
+    "statId": "521",
+    "statName": "Accurate through passes"
+   },
+   {
+    "awayValue": "1",
+    "homeValue": "0",
+    "statId": "17",
+    "statName": "Offsides"
+   },
+   {
+    "awayValue": "10",
+    "homeValue": "11",
+    "statId": "15",
+    "statName": "Free kicks"
+   },
+   {
+    "awayValue": "86% (485/562)",
+    "homeValue": "78% (344/439)",
+    "statId": "342",
+    "statName": "Passes"
+   },
+   {
+    "awayValue": "51% (31/61)",
+    "homeValue": "41% (24/58)",
+    "statId": "517",
+    "statName": "Long passes"
+   },
+   {
+    "awayValue": "77% (151/196)",
+    "homeValue": "66% (81/123)",
+    "statId": "467",
+    "statName": "Passes in final third"
+   },
+   {
+    "awayValue": "23% (3/13)",
+    "homeValue": "21% (4/19)",
+    "statId": "433",
+    "statName": "Crosses"
+   },
+   {
+    "awayValue": "1.83",
+    "homeValue": "0.42",
+    "statId": "503",
+    "statName": "Expected assists (xA)"
+   },
+   {
+    "awayValue": "21",
+    "homeValue": "13",
+    "statId": "18",
+    "statName": "Throw ins"
+   },
+   {
+    "awayValue": "11",
+    "homeValue": "10",
+    "statId": "21",
+    "statName": "Fouls"
+   },
+   {
+    "awayValue": "45% (5/11)",
+    "homeValue": "44% (7/16)",
+    "statId": "475",
+    "statName": "Tackles"
+   },
+   {
+    "awayValue": "40",
+    "homeValue": "49",
+    "statId": "513",
+    "statName": "Duels won"
+   },
+   {
+    "awayValue": "25",
+    "homeValue": "28",
+    "statId": "479",
+    "statName": "Clearances"
+   },
+   {
+    "awayValue": "12",
+    "homeValue": "7",
+    "statId": "434",
+    "statName": "Interceptions"
+   },
+   {
+    "awayValue": "1",
+    "homeValue": "0",
+    "statId": "507",
+    "statName": "Errors leading to shot"
+   },
+   {
+    "awayValue": "0",
+    "homeValue": "0",
+    "statId": "509",
+    "statName": "Errors leading to goal"
+   },
+   {
+    "awayValue": "0",
+    "homeValue": "5",
+    "statId": "19",
+    "statName": "Goalkeeper saves"
+   },
+   {
+    "awayValue": "0.83",
+    "homeValue": "3.10",
+    "statId": "501",
+    "statName": "xGOT faced"
+   },
+   {
+    "awayValue": "-0.17",
+    "homeValue": "1.10",
+    "statId": "511",
+    "statName": "Goals prevented"
+   },
+   {
+    "awayValue": "6",
+    "homeValue": "8",
+    "statId": "20",
+    "statName": "Goal kicks"
+   }
+  ]
+ },
+ {
+  "period": "1st Half",
+  "stats": [
+   {
+    "awayValue": "2.48",
+    "homeValue": "0.98",
+    "statId": "432",
+    "statName": "Expected goals (xG)"
+   },
+   {
+    "awayValue": "64%",
+    "homeValue": "36%",
+    "statId": "12",
+    "statName": "Ball possession"
+   },
+   {
+    "awayValue": "8",
+    "homeValue": "5",
+    "statId": "34",
+    "statName": "Total shots"
+   },
+   {
+    "awayValue": "6",
+    "homeValue": "1",
+    "statId": "13",
+    "statName": "Shots on target"
+   },
+   {
+    "awayValue": "5",
+    "homeValue": "2",
+    "statId": "459",
+    "statName": "Big chances"
+   },
+   {
+    "awayValue": "4",
+    "homeValue": "1",
+    "statId": "16",
+    "statName": "Corner kicks"
+   },
+   {
+    "awayValue": "87% (250/286)",
+    "homeValue": "73% (115/157)",
+    "statId": "342",
+    "statName": "Passes"
+   },
+   {
+    "awayValue": "2.48",
+    "homeValue": "0.98",
+    "statId": "432",
+    "statName": "Expected goals (xG)"
+   },
+   {
+    "awayValue": "2.70",
+    "homeValue": "0.83",
+    "statId": "499",
+    "statName": "xG on target (xGOT)"
+   },
+   {
+    "awayValue": "8",
+    "homeValue": "5",
+    "statId": "34",
+    "statName": "Total shots"
+   },
+   {
+    "awayValue": "6",
+    "homeValue": "1",
+    "statId": "13",
+    "statName": "Shots on target"
+   },
+   {
+    "awayValue": "2",
+    "homeValue": "3",
+    "statId": "14",
+    "statName": "Shots off target"
+   },
+   {
+    "awayValue": "0",
+    "homeValue": "1",
+    "statId": "158",
+    "statName": "Blocked shots"
+   },
+   {
+    "awayValue": "6",
+    "homeValue": "4",
+    "statId": "461",
+    "statName": "Shots inside the box"
+   },
+   {
+    "awayValue": "2",
+    "homeValue": "1",
+    "statId": "463",
+    "statName": "Shots outside the box"
+   },
+   {
+    "awayValue": "0",
+    "homeValue": "1",
+    "statId": "457",
+    "statName": "Hit the woodwork"
+   },
+   {
+    "awayValue": "5",
+    "homeValue": "2",
+    "statId": "459",
+    "statName": "Big chances"
+   },
+   {
+    "awayValue": "4",
+    "homeValue": "1",
+    "statId": "16",
+    "statName": "Corner kicks"
+   },
+   {
+    "awayValue": "18",
+    "homeValue": "7",
+    "statId": "471",
+    "statName": "Touches in opposition box"
+   },
+   {
+    "awayValue": "1",
+    "homeValue": "0",
+    "statId": "521",
+    "statName": "Accurate through passes"
+   },
+   {
+    "awayValue": "0",
+    "homeValue": "0",
+    "statId": "17",
+    "statName": "Offsides"
+   },
+   {
+    "awayValue": "4",
+    "homeValue": "6",
+    "statId": "15",
+    "statName": "Free kicks"
+   },
+   {
+    "awayValue": "87% (250/286)",
+    "homeValue": "73% (115/157)",
+    "statId": "342",
+    "statName": "Passes"
+   },
+   {
+    "awayValue": "50% (14/28)",
+    "homeValue": "47% (15/32)",
+    "statId": "517",
+    "statName": "Long passes"
+   },
+   {
+    "awayValue": "80% (89/111)",
+    "homeValue": "41% (17/41)",
+    "statId": "467",
+    "statName": "Passes in final third"
+   },
+   {
+    "awayValue": "22% (2/9)",
+    "homeValue": "57% (4/7)",
+    "statId": "433",
+    "statName": "Crosses"
+   },
+   {
+    "awayValue": "1.50",
+    "homeValue": "0.29",
+    "statId": "503",
+    "statName": "Expected assists (xA)"
+   },
+   {
+    "awayValue": "11",
+    "homeValue": "6",
+    "statId": "18",
+    "statName": "Throw ins"
+   },
+   {
+    "awayValue": "6",
+    "homeValue": "4",
+    "statId": "21",
+    "statName": "Fouls"
+   },
+   {
+    "awayValue": "37% (3/8)",
+    "homeValue": "80% (4/5)",
+    "statId": "475",
+    "statName": "Tackles"
+   },
+   {
+    "awayValue": "20",
+    "homeValue": "20",
+    "statId": "513",
+    "statName": "Duels won"
+   },
+   {
+    "awayValue": "9",
+    "homeValue": "17",
+    "statId": "479",
+    "statName": "Clearances"
+   },
+   {
+    "awayValue": "6",
+    "homeValue": "5",
+    "statId": "434",
+    "statName": "Interceptions"
+   },
+   {
+    "awayValue": "0",
+    "homeValue": "0",
+    "statId": "507",
+    "statName": "Errors leading to shot"
+   },
+   {
+    "awayValue": "0",
+    "homeValue": "0",
+    "statId": "509",
+    "statName": "Errors leading to goal"
+   },
+   {
+    "awayValue": "0",
+    "homeValue": "3",
+    "statId": "19",
+    "statName": "Goalkeeper saves"
+   },
+   {
+    "awayValue": "0.83",
+    "homeValue": "2.70",
+    "statId": "501",
+    "statName": "xGOT faced"
+   },
+   {
+    "awayValue": "-0.17",
+    "homeValue": "0.70",
+    "statId": "511",
+    "statName": "Goals prevented"
+   },
+   {
+    "awayValue": "2",
+    "homeValue": "5",
+    "statId": "20",
+    "statName": "Goal kicks"
+   }
+  ]
+ },
+ {
+  "period": "2nd Half",
+  "stats": [
+   {
+    "awayValue": "0.56",
+    "homeValue": "0.17",
+    "statId": "432",
+    "statName": "Expected goals (xG)"
+   },
+   {
+    "awayValue": "49%",
+    "homeValue": "51%",
+    "statId": "12",
+    "statName": "Ball possession"
+   },
+   {
+    "awayValue": "7",
+    "homeValue": "3",
+    "statId": "34",
+    "statName": "Total shots"
+   },
+   {
+    "awayValue": "2",
+    "homeValue": "0",
+    "statId": "13",
+    "statName": "Shots on target"
+   },
+   {
+    "awayValue": "0",
+    "homeValue": "0",
+    "statId": "459",
+    "statName": "Big chances"
+   },
+   {
+    "awayValue": "1",
+    "homeValue": "0",
+    "statId": "16",
+    "statName": "Corner kicks"
+   },
+   {
+    "awayValue": "85% (235/276)",
+    "homeValue": "81% (229/282)",
+    "statId": "342",
+    "statName": "Passes"
+   },
+   {
+    "awayValue": "1",
+    "homeValue": "1",
+    "statId": "23",
+    "statName": "Yellow cards"
+   },
+   {
+    "awayValue": "0.56",
+    "homeValue": "0.17",
+    "statId": "432",
+    "statName": "Expected goals (xG)"
+   },
+   {
+    "awayValue": "0.40",
+    "homeValue": "0.00",
+    "statId": "499",
+    "statName": "xG on target (xGOT)"
+   },
+   {
+    "awayValue": "7",
+    "homeValue": "3",
+    "statId": "34",
+    "statName": "Total shots"
+   },
+   {
+    "awayValue": "2",
+    "homeValue": "0",
+    "statId": "13",
+    "statName": "Shots on target"
+   },
+   {
+    "awayValue": "2",
+    "homeValue": "2",
+    "statId": "14",
+    "statName": "Shots off target"
+   },
+   {
+    "awayValue": "3",
+    "homeValue": "1",
+    "statId": "158",
+    "statName": "Blocked shots"
+   },
+   {
+    "awayValue": "6",
+    "homeValue": "1",
+    "statId": "461",
+    "statName": "Shots inside the box"
+   },
+   {
+    "awayValue": "1",
+    "homeValue": "2",
+    "statId": "463",
+    "statName": "Shots outside the box"
+   },
+   {
+    "awayValue": "0",
+    "homeValue": "0",
+    "statId": "457",
+    "statName": "Hit the woodwork"
+   },
+   {
+    "awayValue": "0",
+    "homeValue": "0",
+    "statId": "459",
+    "statName": "Big chances"
+   },
+   {
+    "awayValue": "1",
+    "homeValue": "0",
+    "statId": "16",
+    "statName": "Corner kicks"
+   },
+   {
+    "awayValue": "11",
+    "homeValue": "6",
+    "statId": "471",
+    "statName": "Touches in opposition box"
+   },
+   {
+    "awayValue": "0",
+    "homeValue": "0",
+    "statId": "521",
+    "statName": "Accurate through passes"
+   },
+   {
+    "awayValue": "1",
+    "homeValue": "0",
+    "statId": "17",
+    "statName": "Offsides"
+   },
+   {
+    "awayValue": "6",
+    "homeValue": "5",
+    "statId": "15",
+    "statName": "Free kicks"
+   },
+   {
+    "awayValue": "85% (235/276)",
+    "homeValue": "81% (229/282)",
+    "statId": "342",
+    "statName": "Passes"
+   },
+   {
+    "awayValue": "52% (17/33)",
+    "homeValue": "35% (9/26)",
+    "statId": "517",
+    "statName": "Long passes"
+   },
+   {
+    "awayValue": "73% (62/85)",
+    "homeValue": "78% (64/82)",
+    "statId": "467",
+    "statName": "Passes in final third"
+   },
+   {
+    "awayValue": "25% (1/4)",
+    "homeValue": "0% (0/12)",
+    "statId": "433",
+    "statName": "Crosses"
+   },
+   {
+    "awayValue": "0.33",
+    "homeValue": "0.13",
+    "statId": "503",
+    "statName": "Expected assists (xA)"
+   },
+   {
+    "awayValue": "10",
+    "homeValue": "7",
+    "statId": "18",
+    "statName": "Throw ins"
+   },
+   {
+    "awayValue": "5",
+    "homeValue": "6",
+    "statId": "21",
+    "statName": "Fouls"
+   },
+   {
+    "awayValue": "67% (2/3)",
+    "homeValue": "27% (3/11)",
+    "statId": "475",
+    "statName": "Tackles"
+   },
+   {
+    "awayValue": "20",
+    "homeValue": "29",
+    "statId": "513",
+    "statName": "Duels won"
+   },
+   {
+    "awayValue": "16",
+    "homeValue": "11",
+    "statId": "479",
+    "statName": "Clearances"
+   },
+   {
+    "awayValue": "6",
+    "homeValue": "2",
+    "statId": "434",
+    "statName": "Interceptions"
+   },
+   {
+    "awayValue": "1",
+    "homeValue": "0",
+    "statId": "507",
+    "statName": "Errors leading to shot"
+   },
+   {
+    "awayValue": "0",
+    "homeValue": "0",
+    "statId": "509",
+    "statName": "Errors leading to goal"
+   },
+   {
+    "awayValue": "0",
+    "homeValue": "2",
+    "statId": "19",
+    "statName": "Goalkeeper saves"
+   },
+   {
+    "awayValue": "0.00",
+    "homeValue": "0.40",
+    "statId": "501",
+    "statName": "xGOT faced"
+   },
+   {
+    "awayValue": "0.00",
+    "homeValue": "0.40",
+    "statId": "511",
+    "statName": "Goals prevented"
+   },
+   {
+    "awayValue": "4",
+    "homeValue": "3",
+    "statId": "20",
+    "statName": "Goal kicks"
+   }
+  ]
+ }
+]

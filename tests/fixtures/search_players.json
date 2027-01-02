@@ -1,0 +1,163 @@
+{
+ "query": "saka",
+ "results": [
+  {
+   "id": "08NLEo06",
+   "url": "saka-bukayo",
+   "name": "Saka Bukayo",
+   "link": "/api/flashscore/player/saka-bukayo/08NLEo06",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "player",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 198,
+    "name": "England",
+    "images": [
+     "https://static.flashscore.com/res/image/data/2yGc8QR6-fqCjSvcO.png",
+     "https://static.flashscore.com/res/image/data/dbF17psD-fqCjSvcO.png"
+    ],
+    "link": "/api/flashscore/football/england:198"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/SGpakbbs-jqeVfCId.jpeg",
+    "https://static.flashscore.com/res/image/data/pCHmmTYA-jqeVfCId.png"
+   ],
+   "teams": [
+    {
+     "id": "j9N9ZNFA",
+     "name": "England",
+     "link": "/api/flashscore/team/england/j9N9ZNFA",
+     "kind": "NOMINATION",
+     "participantType": {
+      "id": 17,
+      "name": "National"
+     }
+    },
+    {
+     "id": "hA1Zm19f",
+     "name": "Arsenal",
+     "link": "/api/flashscore/team/arsenal/hA1Zm19f",
+     "kind": "TEAM",
+     "participantType": {
+      "id": 1,
+      "name": "Team"
+     }
+    }
+   ]
+  },
+  {
+   "id": "AeBHWNls",
+   "url": "sakamoto-rei",
+   "name": "Sakamoto Rei",
+   "link": "/api/flashscore/player/sakamoto-rei/AeBHWNls",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "player",
+   "sport": {
+    "id": 2,
+    "name": "Tennis"
+   },
+   "country": {
+    "id": 100,
+    "name": "Japan",
+    "images": [
+     "https://static.flashscore.com/res/image/data/Cp8XHAq1-Sz3v6Urh.png",
+     "https://static.flashscore.com/res/image/data/677yHUb7-Sz3v6Urh.png"
+    ],
+    "link": "/api/flashscore/tennis/japan:100"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/6PtFpCq4-QokFTpDM.jpeg",
+    "https://static.flashscore.com/res/image/data/4MN2eTcM-4xlJS4SS.png"
+   ],
+   "teams": []
+  },
+  {
+   "id": "zZoU3kJa",
+   "url": "sakatsume-himeno",
+   "name": "Sakatsume Himeno",
+   "link": "/api/flashscore/player/sakatsume-himeno/zZoU3kJa",
+   "gender": {
+    "id": 2,
+    "name": "Women"
+   },
+   "type": "player",
+   "sport": {
+    "id": 2,
+    "name": "Tennis"
+   },
+   "country": {
+    "id": 100,
+    "name": "Japan",
+    "images": [
+     "https://static.flashscore.com/res/image/data/Cp8XHAq1-Sz3v6Urh.png",
+     "https://static.flashscore.com/res/image/data/677yHUb7-Sz3v6Urh.png"
+    ],
+    "link": "/api/flashscore/tennis/japan:100"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/8UEXFRcs-l2yuHAxO.jpeg",
+    "https://static.flashscore.com/res/image/data/hxBKQrCa-l2yuHAxO.png"
+   ],
+   "teams": []
+  },
+  {
+   "id": "hAB114Wk",
+   "url": "sakar-faik",
+   "name": "Sakar Faik",
+   "link": "/api/flashscore/player/sakar-faik/hAB114Wk",
+   "gender": {
+    "id": 1,
+    "name": "Men"
+   },
+   "type": "player",
+   "sport": {
+    "id": 1,
+    "name": "Soccer"
+   },
+   "country": {
+    "id": 77,
+    "name": "France",
+    "images": [
+     "https://static.flashscore.com/res/image/data/YwNQTQ7C-IqEa4ziS.png",
+     "https://static.flashscore.com/res/image/data/S0MUSpNI-IqEa4ziS.png"
+    ],
+    "link": "/api/flashscore/football/france:77"
+   },
+   "images": [
+    "https://static.flashscore.com/res/image/data/Y7Gzy3Nh-8Kw41Rbf.jpeg",
+    "https://static.flashscore.com/res/image/data/jo2OoKyB-8Kw41Rbf.png"
+   ],
+   "teams": [
+    {
+     "id": "EekvEtnc",
+     "name": "Augsburg II",
+     "link": "/api/flashscore/team/augsburg-ii/EekvEtnc",
+     "kind": "NOMINATION",
+     "participantType": {
+      "id": 1,
+      "name": "Team"
+     }
+    },
+    {
+     "id": "fTVNku3I",
+     "name": "Augsburg",
+     "link": "/api/flashscore/team/augsburg/fTVNku3I",
+     "kind": "TEAM",
+     "participantType": {
+      "id": 1,
+      "name": "Team"
+     }
+    }
+   ]
+  }
+ ]
+}
