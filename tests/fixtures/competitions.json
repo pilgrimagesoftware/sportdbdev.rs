@@ -1,0 +1,182 @@
+[
+ {
+  "id": "dYlOSQOD",
+  "name": "Premier League",
+  "slug": "premier-league",
+  "link": "/api/flashscore/football/england:198/premier-league:dYlOSQOD"
+ },
+ {
+  "id": "2DSCa5fE",
+  "name": "Championship",
+  "slug": "championship",
+  "link": "/api/flashscore/football/england:198/championship:2DSCa5fE"
+ },
+ {
+  "id": "rJSMG3H0",
+  "name": "League One",
+  "slug": "league-one",
+  "link": "/api/flashscore/football/england:198/league-one:rJSMG3H0"
+ },
+ {
+  "id": "0MwU4NW6",
+  "name": "League Two",
+  "slug": "league-two",
+  "link": "/api/flashscore/football/england:198/league-two:0MwU4NW6"
+ },
+ {
+  "id": "4CWHXGM1",
+  "name": "National League",
+  "slug": "national-league",
+  "link": "/api/flashscore/football/england:198/national-league:4CWHXGM1"
+ },
+ {
+  "id": "rsMtLd7e",
+  "name": "National League North",
+  "slug": "national-league-north",
+  "link": "/api/flashscore/football/england:198/national-league-north:rsMtLd7e"
+ },
+ {
+  "id": "QPXiMdx8",
+  "name": "National League South",
+  "slug": "national-league-south",
+  "link": "/api/flashscore/football/england:198/national-league-south:QPXiMdx8"
+ },
+ {
+  "id": "MFppGns2",
+  "name": "National League Cup",
+  "slug": "national-league-cup",
+  "link": "/api/flashscore/football/england:198/national-league-cup:MFppGns2"
+ },
+ {
+  "id": "vDxY3snD",
+  "name": "NPL Premier Division",
+  "slug": "npl-premier-division",
+  "link": "/api/flashscore/football/england:198/npl-premier-division:vDxY3snD"
+ },
+ {
+  "id": "I5paWyvs",
+  "name": "Southern League Premier Central",
+  "slug": "southern-league-premier-central",
+  "link": "/api/flashscore/football/england:198/southern-league-premier-central:I5paWyvs"
+ },
+ {
+  "id": "W8l3Vegm",
+  "name": "Southern League Premier South",
+  "slug": "southern-league-premier-south",
+  "link": "/api/flashscore/football/england:198/southern-league-premier-south:W8l3Vegm"
+ },
+ {
+  "id": "A5UEIPnl",
+  "name": "Isthmian League Premier Division",
+  "slug": "isthmian-league-premier-division",
+  "link": "/api/flashscore/football/england:198/isthmian-league-premier-division:A5UEIPnl"
+ },
+ {
+  "id": "lYQtaqPQ",
+  "name": "FA Cup",
+  "slug": "fa-cup",
+  "link": "/api/flashscore/football/england:198/fa-cup:lYQtaqPQ"
+ },
+ {
+  "id": "OMT80ou8",
+  "name": "EFL Cup",
+  "slug": "efl-cup",
+  "link": "/api/flashscore/football/england:198/efl-cup:OMT80ou8"
+ },
+ {
+  "id": "AsSx0P9K",
+  "name": "FA Community Shield",
+  "slug": "fa-community-shield",
+  "link": "/api/flashscore/football/england:198/fa-community-shield:AsSx0P9K"
+ },
+ {
+  "id": "4STIHq2f",
+  "name": "EFL Trophy",
+  "slug": "efl-trophy",
+  "link": "/api/flashscore/football/england:198/efl-trophy:4STIHq2f"
+ },
+ {
+  "id": "QyiV55Xs",
+  "name": "FA Trophy",
+  "slug": "fa-trophy",
+  "link": "/api/flashscore/football/england:198/fa-trophy:QyiV55Xs"
+ },
+ {
+  "id": "CfcJv4MD",
+  "name": "Premier League 2",
+  "slug": "premier-league-2",
+  "link": "/api/flashscore/football/england:198/premier-league-2:CfcJv4MD"
+ },
+ {
+  "id": "8WehgikI",
+  "name": "Professional Development League",
+  "slug": "professional-development-league",
+  "link": "/api/flashscore/football/england:198/professional-development-league:8WehgikI"
+ },
+ {
+  "id": "rDtEtaDn",
+  "name": "Premier League Cup",
+  "slug": "premier-league-cup",
+  "link": "/api/flashscore/football/england:198/premier-league-cup:rDtEtaDn"
+ },
+ {
+  "id": "4jNxMxhk",
+  "name": "Premier League U18",
+  "slug": "premier-league-u18",
+  "link": "/api/flashscore/football/england:198/premier-league-u18:4jNxMxhk"
+ },
+ {
+  "id": "4CIh5uRh",
+  "name": "FA Youth Cup",
+  "slug": "fa-youth-cup",
+  "link": "/api/flashscore/football/england:198/fa-youth-cup:4CIh5uRh"
+ },
+ {
+  "id": "Q7cwvk2U",
+  "name": "Baller League - UK",
+  "slug": "baller-league-uk",
+  "link": "/api/flashscore/football/england:198/baller-league-uk:Q7cwvk2U"
+ },
+ {
+  "id": "h83Rfggo",
+  "name": "WSL",
+  "slug": "wsl",
+  "link": "/api/flashscore/football/england:198/wsl:h83Rfggo"
+ },
+ {
+  "id": "23rH3oco",
+  "name": "WSL 2",
+  "slug": "wsl-2",
+  "link": "/api/flashscore/football/england:198/wsl-2:23rH3oco"
+ },
+ {
+  "id": "fgpKS4TK",
+  "name": "Women's National League North",
+  "slug": "women-s-national-league-north",
+  "link": "/api/flashscore/football/england:198/women-s-national-league-north:fgpKS4TK"
+ },
+ {
+  "id": "YqqOROrR",
+  "name": "Women's National League South",
+  "slug": "women-s-national-league-south",
+  "link": "/api/flashscore/football/england:198/women-s-national-league-south:YqqOROrR"
+ },
+ {
+  "id": "KSTp0qTp",
+  "name": "Women's National League Play Offs",
+  "slug": "women-s-national-league-play-offs",
+  "link": "/api/flashscore/football/england:198/women-s-national-league-play-offs:KSTp0qTp"
+ },
+ {
+  "id": "QmryvWCK",
+  "name": "Women’s FA Cup",
+  "slug": "women-s-fa-cup",
+  "link": "/api/flashscore/football/england:198/women-s-fa-cup:QmryvWCK"
+ },
+ {
+  "id": "lEsYAzPG",
+  "name": "Women's League Cup",
+  "slug": "women-s-league-cup",
+  "link": "/api/flashscore/football/england:198/women-s-league-cup:lEsYAzPG"
+ }
+]

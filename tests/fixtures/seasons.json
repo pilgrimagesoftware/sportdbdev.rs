@@ -1,0 +1,42 @@
+[
+ {
+  "season": "2026-2027",
+  "results": "/api/flashscore/football/england:198/premier-league:dYlOSQOD/2026-2027/results?page=1",
+  "fixtures": "/api/flashscore/football/england:198/premier-league:dYlOSQOD/2026-2027/fixtures?page=1",
+  "standings": "/api/flashscore/football/england:198/premier-league:dYlOSQOD/2026-2027/standings",
+  "stages": "/api/flashscore/football/england:198/premier-league:dYlOSQOD/2026-2027/stages",
+  "flashcoreUrl": "https://www.flashscore.com/football/england/premier-league-2026-2027/"
+ },
+ {
+  "season": "2025-2026",
+  "results": "/api/flashscore/football/england:198/premier-league:dYlOSQOD/2025-2026/results?page=1",
+  "fixtures": "/api/flashscore/football/england:198/premier-league:dYlOSQOD/2025-2026/fixtures?page=1",
+  "standings": "/api/flashscore/football/england:198/premier-league:dYlOSQOD/2025-2026/standings",
+  "stages": "/api/flashscore/football/england:198/premier-league:dYlOSQOD/2025-2026/stages",
+  "flashcoreUrl": "https://www.flashscore.com/football/england/premier-league-2025-2026/"
+ },
+ {
+  "season": "2024-2025",
+  "results": "/api/flashscore/football/england:198/premier-league:dYlOSQOD/2024-2025/results?page=1",
+  "fixtures": "/api/flashscore/football/england:198/premier-league:dYlOSQOD/2024-2025/fixtures?page=1",
+  "standings": "/api/flashscore/football/england:198/premier-league:dYlOSQOD/2024-2025/standings",
+  "stages": "/api/flashscore/football/england:198/premier-league:dYlOSQOD/2024-2025/stages",
+  "flashcoreUrl": "https://www.flashscore.com/football/england/premier-league-2024-2025/"
+ },
+ {
+  "season": "2023-2024",
+  "results": "/api/flashscore/football/england:198/premier-league:dYlOSQOD/2023-2024/results?page=1",
+  "fixtures": "/api/flashscore/football/england:198/premier-league:dYlOSQOD/2023-2024/fixtures?page=1",
+  "standings": "/api/flashscore/football/england:198/premier-league:dYlOSQOD/2023-2024/standings",
+  "stages": "/api/flashscore/football/england:198/premier-league:dYlOSQOD/2023-2024/stages",
+  "flashcoreUrl": "https://www.flashscore.com/football/england/premier-league-2023-2024/"
+ },
+ {
+  "season": "2022-2023",
+  "results": "/api/flashscore/football/england:198/premier-league:dYlOSQOD/2022-2023/results?page=1",
+  "fixtures": "/api/flashscore/football/england:198/premier-league:dYlOSQOD/2022-2023/fixtures?page=1",
+  "standings": "/api/flashscore/football/england:198/premier-league:dYlOSQOD/2022-2023/standings",
+  "stages": "/api/flashscore/football/england:198/premier-league:dYlOSQOD/2022-2023/stages",
+  "flashcoreUrl": "https://www.flashscore.com/football/england/premier-league-2022-2023/"
+ }
+]

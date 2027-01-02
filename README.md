@@ -18,6 +18,51 @@ Add this to your `Cargo.toml`:
 sportdbdev = "0.1"
 ```
 
+Every request needs an API key from [sportdb.dev](https://sportdb.dev). Pass it to
+`Client::new`; the library never reads the environment.
+
+List a country's competitions:
+
+```rust,no_run
+use sportdbdev::{models::Competition, Client};
+
+# async fn run(api_key: String) -> Result<(), sportdbdev::Error> {
+let client = Client::new(api_key)?;
+for competition in Competition::list(&client, "football", "england:198").await? {
+    println!("{}", competition.name);
+}
+# Ok(())
+# }
+```
+
+Read live odds:
+
+```rust,no_run
+use sportdbdev::{models::LiveOdds, Client};
+
+# async fn run(api_key: String) -> Result<(), sportdbdev::Error> {
+let client = Client::new(api_key)?;
+for odds in LiveOdds::list(&client, "football").await? {
+    println!("{}: {:?} {:?} {:?}", odds.event_id, odds.odds1, odds.odds0, odds.odds2);
+}
+# Ok(())
+# }
+```
+
+Network methods are `async` and need a Tokio runtime. API quotas are counted per
+month; a `429` response becomes `Error::RateLimited`.
+
+### Features
+
+`http-client` (default) adds `Client` and the network methods, using `reqwest`.
+To use only the models and their `serde` implementations, with no networking
+dependencies:
+
+```toml
+[dependencies]
+sportdbdev = { version = "0.1", default-features = false }
+```
+
 ## Change log
 
 [CHANGELOG](CHANGELOG.md)

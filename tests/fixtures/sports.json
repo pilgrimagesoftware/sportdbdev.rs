@@ -1,0 +1,202 @@
+[
+ {
+  "id": 1,
+  "link": "/api/flashscore/football",
+  "live": "/api/flashscore/football/live"
+ },
+ {
+  "id": 2,
+  "link": "/api/flashscore/tennis",
+  "live": "/api/flashscore/tennis/live"
+ },
+ {
+  "id": 3,
+  "link": "/api/flashscore/basketball",
+  "live": "/api/flashscore/basketball/live"
+ },
+ {
+  "id": 4,
+  "link": "/api/flashscore/hockey",
+  "live": "/api/flashscore/hockey/live"
+ },
+ {
+  "id": 5,
+  "link": "/api/flashscore/american-football",
+  "live": "/api/flashscore/american-football/live"
+ },
+ {
+  "id": 6,
+  "link": "/api/flashscore/baseball",
+  "live": "/api/flashscore/baseball/live"
+ },
+ {
+  "id": 7,
+  "link": "/api/flashscore/handball",
+  "live": "/api/flashscore/handball/live"
+ },
+ {
+  "id": 8,
+  "link": "/api/flashscore/rugby-union",
+  "live": "/api/flashscore/rugby-union/live"
+ },
+ {
+  "id": 9,
+  "link": "/api/flashscore/floorball",
+  "live": "/api/flashscore/floorball/live"
+ },
+ {
+  "id": 10,
+  "link": "/api/flashscore/bandy",
+  "live": "/api/flashscore/bandy/live"
+ },
+ {
+  "id": 11,
+  "link": "/api/flashscore/futsal",
+  "live": "/api/flashscore/futsal/live"
+ },
+ {
+  "id": 12,
+  "link": "/api/flashscore/volleyball",
+  "live": "/api/flashscore/volleyball/live"
+ },
+ {
+  "id": 13,
+  "link": "/api/flashscore/cricket",
+  "live": "/api/flashscore/cricket/live"
+ },
+ {
+  "id": 14,
+  "link": "/api/flashscore/darts",
+  "live": "/api/flashscore/darts/live"
+ },
+ {
+  "id": 15,
+  "link": "/api/flashscore/snooker",
+  "live": "/api/flashscore/snooker/live"
+ },
+ {
+  "id": 16,
+  "link": "/api/flashscore/boxing",
+  "live": "/api/flashscore/boxing/live"
+ },
+ {
+  "id": 17,
+  "link": "/api/flashscore/beach-volleyball",
+  "live": "/api/flashscore/beach-volleyball/live"
+ },
+ {
+  "id": 18,
+  "link": "/api/flashscore/aussie-rules",
+  "live": "/api/flashscore/aussie-rules/live"
+ },
+ {
+  "id": 19,
+  "link": "/api/flashscore/rugby-league",
+  "live": "/api/flashscore/rugby-league/live"
+ },
+ {
+  "id": 21,
+  "link": "/api/flashscore/badminton",
+  "live": "/api/flashscore/badminton/live"
+ },
+ {
+  "id": 22,
+  "link": "/api/flashscore/water-polo",
+  "live": "/api/flashscore/water-polo/live"
+ },
+ {
+  "id": 23,
+  "link": "/api/flashscore/golf",
+  "live": "/api/flashscore/golf/live"
+ },
+ {
+  "id": 24,
+  "link": "/api/flashscore/field-hockey",
+  "live": "/api/flashscore/field-hockey/live"
+ },
+ {
+  "id": 25,
+  "link": "/api/flashscore/table-tennis",
+  "live": "/api/flashscore/table-tennis/live"
+ },
+ {
+  "id": 26,
+  "link": "/api/flashscore/beach-soccer",
+  "live": "/api/flashscore/beach-soccer/live"
+ },
+ {
+  "id": 28,
+  "link": "/api/flashscore/mma",
+  "live": "/api/flashscore/mma/live"
+ },
+ {
+  "id": 29,
+  "link": "/api/flashscore/netball",
+  "live": "/api/flashscore/netball/live"
+ },
+ {
+  "id": 30,
+  "link": "/api/flashscore/pesapallo",
+  "live": "/api/flashscore/pesapallo/live"
+ },
+ {
+  "id": 31,
+  "link": "/api/flashscore/motorsport",
+  "live": "/api/flashscore/motorsport/live"
+ },
+ {
+  "id": 32,
+  "link": "/api/flashscore/auto-racing",
+  "live": "/api/flashscore/auto-racing/live"
+ },
+ {
+  "id": 33,
+  "link": "/api/flashscore/moto-racing",
+  "live": "/api/flashscore/moto-racing/live"
+ },
+ {
+  "id": 34,
+  "link": "/api/flashscore/cycling",
+  "live": "/api/flashscore/cycling/live"
+ },
+ {
+  "id": 35,
+  "link": "/api/flashscore/horse-racing",
+  "live": "/api/flashscore/horse-racing/live"
+ },
+ {
+  "id": 36,
+  "link": "/api/flashscore/esports",
+  "live": "/api/flashscore/esports/live"
+ },
+ {
+  "id": 37,
+  "link": "/api/flashscore/winter-sports",
+  "live": "/api/flashscore/winter-sports/live"
+ },
+ {
+  "id": 38,
+  "link": "/api/flashscore/ski-jumping",
+  "live": "/api/flashscore/ski-jumping/live"
+ },
+ {
+  "id": 39,
+  "link": "/api/flashscore/alpine-skiing",
+  "live": "/api/flashscore/alpine-skiing/live"
+ },
+ {
+  "id": 40,
+  "link": "/api/flashscore/cross-country-skiing",
+  "live": "/api/flashscore/cross-country-skiing/live"
+ },
+ {
+  "id": 41,
+  "link": "/api/flashscore/biathlon",
+  "live": "/api/flashscore/biathlon/live"
+ },
+ {
+  "id": 42,
+  "link": "/api/flashscore/kabaddi",
+  "live": "/api/flashscore/kabaddi/live"
+ }
+]

@@ -29,7 +29,57 @@
 - [Live-data resources (live events, live odds) may have looser or more volatile schemas than static resources (sports, countries)] → Model optional/nullable fields conservatively (`Option<T>`) rather than assuming completeness, and add fixture-based tests using captured real responses.
 - [Duplicating scaffolding effort across `openligadb.rs` and `sportdb.rs` instead of sharing tooling] → Accepted trade-off: each SDK crate is independently versioned and released; shared scaffolding lives in the `repo-setup-standard` skill/template, not in a shared crate dependency.
 
-## Open Questions
+## API Findings (task 1.5, checked 2027-01-01)
 
-- Does sportdb.dev require an API key or auth token for any of these endpoints? If so, the client needs a credential-configuration mechanism (constructor param or env var) — to be confirmed against the live API before implementation and reflected in tasks.md.
-- Are there rate limits on sportdb.dev that the crate should surface as a distinct error variant (vs. a generic HTTP error), so callers can implement backoff themselves?
+### Auth
+
+- Base URL `https://api.sportdb.dev`, all routes under `/api/flashscore`, GET only, JSON.
+- Every request needs an `X-API-Key` header. Observed without a key: `401 {"detail":"Missing API key"}`. With a bad key: `401 {"detail":"Invalid API key"}`.
+- The client takes the key as a constructor parameter and never logs it.
+- The OpenAPI spec (`/api/openapi.json`) only declares a catch-all `/api/flashscore/{full_path}`, so it gives no per-route schemas.
+
+### Rate limits
+
+Verified via authenticated REST calls (2027-01-01): responses carry monthly quota headers (`x-plan`, `x-quota`, `x-usage-month`; e.g., `free` / `1000` monthly calls). Map HTTP `429` to `Error::RateLimited` and treat quota/rate-limit headers as optional.
+
+### Routes
+
+Paths come from the `endpoint` field reported by the `sportdbdotdev` MCP server. `{country}` is `slug:id` (`england:198`), `{competition}` is `slug:id` (`premier-league:dYlOSQOD`).
+
+| Fixture | Path |
+|---|---|
+| `sports` | `/api/flashscore/sports` |
+| `countries` | `/api/flashscore/{sport}` |
+| `competitions` | `/api/flashscore/{sport}/{country}` |
+| `seasons` | `/api/flashscore/{sport}/{country}/{competition}` |
+| `standings` | `.../{competition}/{season}/standings` |
+| `fixtures` | `.../{competition}/{season}/fixtures?page=N` |
+| `results` | `.../{competition}/{season}/results?page=N` |
+| `live_events` | `/api/flashscore/{sport}/live` |
+| `live_odds` | `/api/flashscore/{sport}/live/odds` |
+| `match_details` | `/api/flashscore/match/{match_id}/details` |
+| `match_stats` | `/api/flashscore/match/{match_id}/stats` |
+| `match_lineups` | `/api/flashscore/match/{match_id}/lineups` |
+| `team` | `/api/flashscore/team/{slug}/{id}` |
+| `player` | `/api/flashscore/player/{slug}/{id}` |
+| `search`, `search_players` | `/api/flashscore/search?q=&type=player\|team\|competition` |
+
+Query parameters:
+
+- `page`: 1-based, shown in the API's own season links. A page past the end yields `null`, not `[]`.
+- `q`, `type`: `type` is optional; the site documents `?q=messi&type=player`.
+- `offset` (day offset) and `tz` on `live`: verified via authenticated REST (`GET /api/flashscore/football/live?offset=0&tz=0` -> HTTP 200, bare JSON array).
+- `with_events`: **unverified**, found in neither the MCP tools nor the site.
+
+Not covered by this change but linked from responses: `stages`, `odds`, `playerstats`, `predicted-lineups`.
+
+### Response envelope
+
+Verified via authenticated REST (`GET /api/flashscore/sports` -> bare JSON array of 40 items; `GET /api/flashscore/football/live?offset=0&tz=0` -> bare JSON array): REST returns bare arrays and objects directly (no `{endpoint, data}` wrapper). The fixtures captured from MCP `data` match the live REST response shape directly.
+
+### Model notes
+
+- Several fields are a string or an array of strings: `incident{Type,TypeName,PlayerId,PlayerName,PlayerUrl,Commentary}` in match details, `lineupIncident`/`incidentTooltip`/`incidentTypeName` in lineups, `winner`/`ftWinner` in results.
+- Player career `stats[].value` is an integer, float, or null.
+- Scores, odds, ratings, and Unix times are mostly strings.
+- Seasons, standings, fixtures, results, and live events are trimmed to representative records.
