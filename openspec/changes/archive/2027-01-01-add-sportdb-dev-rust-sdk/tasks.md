@@ -53,7 +53,7 @@
 
 - [x] 9.1 Write README usage examples for at least one static resource (e.g. competitions) and one live resource (e.g. live odds)
 - [x] 9.2 Document the `http-client` feature gate in README, matching `openligadb.rs`'s explanation
-- [ ] 9.3 Cut an initial `0.0.x` release via the `prepare-release` workflow and tag per `docs/git-flow.md`
+- [x] 9.3 Cut an initial `0.0.x` release via the `prepare-release` workflow and tag per `docs/git-flow.md` (released as `v0.1.0`)
 
 ## 10. Meta-repo integration
 
